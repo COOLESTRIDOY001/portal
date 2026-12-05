@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+     <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+    <title>Document</title>
+</head>
+    <style>
+        #firstsection {
+            background-image: linear-gradient( 10deg, blue, white, rgb(214, 29, 60));
+            height: 350px;
+            width: 100%;
+        }
+    </style>
+<body>
+    <!-- NAVBAR -->
+
+    
+<nav class="bg-slate-50 fixed w-full z-20 top-0 start-0 border-b border-default">
+  <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+    <a href="#" class="flex items-center space-x-3 rtl:space-x-reverse">
+        <img src="logo.png" class="h-10 w-15" alt="Grand Success Logo" />
+        <span class=" self-center text-blue-900 lg:text-2xl text-heading font-semibold  sm: text-[12px]">Grand Success <span class="text-pink-500"> School </span> </span>
+    </a>
+</nav>
+    <section id="firstsection" class="pt-30">
+        <h1 class="text-blue-500 font-bold text-2xl text-center mb-5"> Welcome  <span class="text-pink-500"> to Grand Success </span> <span class="text-blue-500">School </span> </h1>
+        <p class="text-black text-center font-medium mb-10">We are dedicated to providing  <span class="text-blue-500"> quality education and </span>  fostering a love for learning.</p>
+        <button class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600 transition duration-300 mt-4 block mx-auto"><a href="https://index-beige-nine.vercel.app/" class="text-white no-underline">Explore Our School</a></button>
+    </section>
+            <!-- #Student Portal LogIN -->
+    <section class="  w-full justify-self-center p-10">
+        <h1 class="text-blue-500 font-bold text-2xl text-center mb-5 pt-5 ">Student Portal Login</h1>  <br>
+        <input type="text" placeholder="Enter your Admission Number" class="border border-gray-300 rounded-lg px-4 py-2 mb-4 w-full text-center" id="admission number" required> <br>
+        <input type="password" placeholder="Enter your Password" class="border border-gray-300 rounded-lg px-4 py-2 mb-4 w-full text-center" check password id="password" required> <br>
+        <button class="bg-blue-500 text-center w-full p-2 font-bold text-white mb-4" onclick="logIn()">Log In Portal </button>
+        <button class="bg-pink-300 text-center w-full p-2 font-bold text-black">Forget Password</button>
+    </section>
+    
+<script>
+    let adnumber;
+    let password1;
+        function logIn() {
+            adnumber = document.getElementById("admission number").value;
+            password1 = document.getElementById("password").value;
+
+            if (adnumber >= "GSS/2025/001" && adnumber <= "GSS/2025/500" && password1 === "ridoy123") {
+                alert("Login successful!");
+                // window.location.href = "student-dashboard.html";
+            } else {
+              alert("Invalid admission number or password.");
+            }
+        }
+</script>
+</body>
+</html>
